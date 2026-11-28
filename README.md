@@ -5,6 +5,8 @@
 the server finds the **nearest online driver**, and the ride is started with a **PIN** the rider shares with the driver.
 
 ![Login](docs/01-login.jpg)
+<img width="1200" height="750" alt="01-login" src="https://github.com/user-attachments/assets/9cca1616-e41e-48fb-8795-9261ecaf5f08" />
+
 
 ## Features
 
