@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#07090f">
+<title>Safar - Every journey begins here</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/safar.css">
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<canvas id="bokeh" aria-hidden="true"></canvas>
+
+<!-- ===================== LOGIN / REGISTER ===================== -->
+<section id="auth-view" class="view" hidden>
+  <div class="scene" id="auth-scene" aria-hidden="true"></div>
+  <div class="letterbox top" aria-hidden="true"></div>
+  <div class="letterbox bottom" aria-hidden="true"></div>
+
+  <div class="auth-layout">
+    <div class="hero-copy">
+      <p class="eyebrow">&#2360;&#2347;&#2364;&#2352; &middot; the journey</p>
+      <h1 class="hero-title">Safar</h1>
+      <p class="hero-tag">Every journey begins with a single request.</p>
+      <ul class="hero-points">
+        <li>Book with your voice in Hindi or English</li>
+        <li>Secure rider and driver accounts</li>
+        <li>Manage every trip from one place</li>
+      </ul>
+    </div>
+
+    <div class="auth-card glass">
+      <div class="tabs" role="tablist">
+        <button class="tab active" data-tab="login" role="tab" type="button">Log in</button>
+        <button class="tab" data-tab="register" role="tab" type="button">Create account</button>
+      </div>
+
+      <form id="login-form" class="form" novalidate>
+        <label>Email
+          <input type="email" id="login-email" autocomplete="email" placeholder="you@example.com" required>
+        </label>
+        <label>Password
+          <input type="password" id="login-password" autocomplete="current-password" placeholder="Your password" required>
+        </label>
+        <button class="btn gold" type="submit">Log in</button>
+      </form>
+
+      <form id="register-form" class="form" novalidate hidden>
+        <div class="segmented" role="radiogroup" aria-label="Account type">
+          <button type="button" class="seg active" data-role="RIDER">I want a ride</button>
+          <button type="button" class="seg" data-role="DRIVER">I drive a cab</button>
+        </div>
+        <label>Full name
+          <input type="text" id="reg-name" autocomplete="name" placeholder="Your name" required>
+        </label>
+        <label>Email
+          <input type="email" id="reg-email" autocomplete="email" placeholder="you@example.com" required>
+        </label>
+        <label>Password <span class="hint">(8 or more characters)</span>
+          <input type="password" id="reg-password" autocomplete="new-password" placeholder="Create a password" required>
+        </label>
+        <div class="two-col">
+          <label>Age
+            <input type="number" id="reg-age" min="18" max="100" placeholder="25" required>
+          </label>
+          <label class="only-rider">Gender
+            <select id="reg-gender">
+              <option value="">Select</option>
+              <option value="MALE">Male</option>
+              <option value="FEMALE">Female</option>
+              <option value="OTHER">Other</option>
+            </select>
+          </label>
+        </div>
+        <button class="btn gold" type="submit">Create account</button>
+      </form>
+
+      <p id="auth-error" class="form-error" role="alert"></p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== APP (after login) ===================== -->
+<section id="app-view" class="view" hidden>
+  <div class="cinema-bg" id="backdrop" aria-hidden="true"></div>
+  <header class="topbar glass">
+    <div class="brand"><span class="brand-hi">&#2360;&#2347;&#2364;&#2352;</span> Safar</div>
+    <div class="topbar-right">
+      <button class="user-chip" id="profile-btn" type="button" title="Edit profile">
+        <span class="avatar" id="user-avatar"></span>
+        <span class="user-meta"><strong id="user-name"></strong><small id="user-role"></small></span>
+      </button>
+      <button class="btn ghost small" id="logout-btn" type="button">Log out</button>
+    </div>
+  </header>
+  <main id="app-main"></main>
+</section>
+
+<div id="toasts" aria-live="polite"></div>
+<script src="/js/scene.js"></script>
+<script src="/js/map.js"></script>
+<script src="/js/app.js"></script>
+</body>
+</html>
