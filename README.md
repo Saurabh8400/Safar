@@ -31,8 +31,8 @@ the server finds the **nearest online driver**, and the ride is started with a *
 
 | Choose your ride | Searching |
 |---|---|
-| <img width="1200" height="794" alt="02-choose-ride" src="https://github.com/user-attachments/assets/b63ad7db-86fd-4a24-bf60-40f9f365fa98" />
- | <img width="1200" height="794" alt="03-searching" src="https://github.com/user-attachments/assets/73ac01f9-20d7-45af-8cb7-d13072f9d16f" />
+| <img width="400" height="794" alt="02-choose-ride" src="https://github.com/user-attachments/assets/b63ad7db-86fd-4a24-bf60-40f9f365fa98" />
+ | <img width="400" height="794" alt="03-searching" src="https://github.com/user-attachments/assets/73ac01f9-20d7-45af-8cb7-d13072f9d16f" />
  |
 | **Driver gets a request** | **Rider receives the PIN** |
 | ![Driver request](docs/04-driver-request.jpg) | ![Rider PIN](docs/05-rider-pin.jpg) |
