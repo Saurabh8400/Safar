@@ -4,7 +4,6 @@
 **Java, Spring Boot, MySQL and plain JavaScript**. Riders book a **Cab, Auto or Bike** by voice or by picking places,
 the server finds the **nearest online driver**, and the ride is started with a **PIN** the rider shares with the driver.
 
-![Login](docs/01-login.jpg)
 <img width="1200" height="750" alt="01-login" src="https://github.com/user-attachments/assets/9cca1616-e41e-48fb-8795-9261ecaf5f08" />
 
 
@@ -32,7 +31,9 @@ the server finds the **nearest online driver**, and the ride is started with a *
 
 | Choose your ride | Searching |
 |---|---|
-| ![Choose a ride](docs/02-choose-ride.jpg) | ![Searching](docs/03-searching.jpg) |
+| <img width="1200" height="794" alt="02-choose-ride" src="https://github.com/user-attachments/assets/b63ad7db-86fd-4a24-bf60-40f9f365fa98" />
+ | <img width="1200" height="794" alt="03-searching" src="https://github.com/user-attachments/assets/73ac01f9-20d7-45af-8cb7-d13072f9d16f" />
+ |
 | **Driver gets a request** | **Rider receives the PIN** |
 | ![Driver request](docs/04-driver-request.jpg) | ![Rider PIN](docs/05-rider-pin.jpg) |
 | **Driver goes to pickup and enters the PIN** | **Ride in progress** |
