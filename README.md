@@ -4,7 +4,7 @@
 **Java, Spring Boot, MySQL and plain JavaScript**. Riders book a **Cab, Auto or Bike** by voice or by picking places,
 the server finds the **nearest online driver**, and the ride is started with a **PIN** the rider shares with the driver.
 
-<img width="400" height="550" alt="01-login" src="https://github.com/user-attachments/assets/f3f4e179-1cdb-4259-a62c-afa9bcb14bb6" />
+<img width="1200" height="650" alt="01-login" src="https://github.com/user-attachments/assets/f3f4e179-1cdb-4259-a62c-afa9bcb14bb6" />
 
 
 ## Features
